@@ -1,0 +1,1161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1100" viewBox="0 0 1440 1100" role="img" aria-labelledby="pt-title pt-desc">
+<title id="pt-title">元素周期表</title>
+<desc id="pt-desc">包含 118 种元素的元素周期表，按周期（行）和族（列）排列，并以颜色区分元素类别。</desc>
+
+  <defs>
+    <linearGradient id="rainbow" x1="0" y1="0" x2="1" y2="0"><stop offset="0.000" stop-color="#4e79a7"/><stop offset="0.111" stop-color="#f28e2b"/><stop offset="0.222" stop-color="#e15759"/><stop offset="0.333" stop-color="#76b7b2"/><stop offset="0.444" stop-color="#59a14f"/><stop offset="0.556" stop-color="#edc948"/><stop offset="0.667" stop-color="#b07aa1"/><stop offset="0.778" stop-color="#ff9da7"/><stop offset="0.889" stop-color="#9c755f"/><stop offset="1.000" stop-color="#8d99a6"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f6f8fb"/>
+    </linearGradient>
+  </defs>
+
+  <style><![CDATA[
+    text { font-family: 'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC',sans-serif; }
+    .title { font-size: 34px; font-weight: 800; fill: #1e293b; letter-spacing: 1px; }
+    .subtitle { font-size: 11.5px; font-weight: 600; fill: #64748b; letter-spacing: 2.6px; }
+    .meta { font-size: 13px; font-weight: 600; fill: #334155; }
+    .meta2 { font-size: 11px; fill: #94a3b8; letter-spacing: 0.5px; }
+    .axis { font-size: 11px; font-weight: 600; fill: #94a3b8; }
+    .num { font-size: 12px; font-weight: 700; }
+    .sym { font-size: 24px; font-weight: 800; text-anchor: middle;
+            font-family: 'Helvetica Neue', Helvetica, Arial, 'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC',sans-serif; }
+    .zh { font-size: 11px; font-weight: 500; fill: #1f2937; text-anchor: middle; }
+    .en { font-size: 7.4px; font-weight: 500; fill: #7b8794; text-anchor: middle;
+           letter-spacing: 0.15px;
+           font-family: 'Helvetica Neue', Helvetica, Arial, 'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC',sans-serif; }
+    .cell .box { transition: stroke-width .12s ease, stroke-opacity .12s ease; }
+    .cell:hover .box { stroke-width: 2.4; stroke-opacity: 0.95; }
+    .spacer-t { font-size: 12px; font-weight: 700; text-anchor: middle; }
+    .spacer-s { font-size: 9px; fill: #94a3b8; text-anchor: middle; }
+    .fb-label { font-size: 10px; font-weight: 700; text-anchor: end; }
+    .legend-title { font-size: 12px; font-weight: 700; fill: #475569; letter-spacing: 1px; }
+    .legend-zh { font-size: 12px; font-weight: 500; fill: #334155; }
+    .legend-en { font-size: 9px; fill: #94a3b8; }
+    .note { font-size: 10px; fill: #94a3b8; }
+    .chip { stroke-width: 1.2; }
+  ]]></style>
+
+  <rect width="1440" height="1100" fill="url(#bg)"/>
+
+
+  <g id="header">
+    <rect x="64" y="38" width="58" height="6" rx="3" fill="url(#rainbow)"/>
+    <text class="title" x="64" y="84">元素周期表</text>
+    <text class="subtitle" x="65" y="106">PERIODIC TABLE OF THE ELEMENTS</text>
+    <text class="meta" x="1392" y="76" text-anchor="end">118 种元素</text>
+    <text class="meta2" x="1392" y="97" text-anchor="end">7 周期 · 18 族 · 原子序数 1–118</text>
+  </g>
+
+  <g id="group-numbers" class="axis">
+    <text x="99.0" y="124" text-anchor="middle">1</text>
+    <text x="173.0" y="124" text-anchor="middle">2</text>
+    <text x="247.0" y="124" text-anchor="middle">3</text>
+    <text x="321.0" y="124" text-anchor="middle">4</text>
+    <text x="395.0" y="124" text-anchor="middle">5</text>
+    <text x="469.0" y="124" text-anchor="middle">6</text>
+    <text x="543.0" y="124" text-anchor="middle">7</text>
+    <text x="617.0" y="124" text-anchor="middle">8</text>
+    <text x="691.0" y="124" text-anchor="middle">9</text>
+    <text x="765.0" y="124" text-anchor="middle">10</text>
+    <text x="839.0" y="124" text-anchor="middle">11</text>
+    <text x="913.0" y="124" text-anchor="middle">12</text>
+    <text x="987.0" y="124" text-anchor="middle">13</text>
+    <text x="1061.0" y="124" text-anchor="middle">14</text>
+    <text x="1135.0" y="124" text-anchor="middle">15</text>
+    <text x="1209.0" y="124" text-anchor="middle">16</text>
+    <text x="1283.0" y="124" text-anchor="middle">17</text>
+    <text x="1357.0" y="124" text-anchor="middle">18</text>
+  </g>
+  <g id="period-numbers" class="axis">
+    <text x="42" y="184.0" text-anchor="end">1</text>
+    <text x="42" y="270.0" text-anchor="end">2</text>
+    <text x="42" y="356.0" text-anchor="end">3</text>
+    <text x="42" y="442.0" text-anchor="end">4</text>
+    <text x="42" y="528.0" text-anchor="end">5</text>
+    <text x="42" y="614.0" text-anchor="end">6</text>
+    <text x="42" y="700.0" text-anchor="end">7</text>
+  </g>
+  <g class="spacer"><rect x="212" y="570" width="70" height="80" rx="9" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 3"/><text class="spacer-t" x="247.0" y="609" fill="#8a5a3c">57–71</text><text class="spacer-s" x="247.0" y="625">镧系</text></g>
+  <g class="spacer"><rect x="212" y="656" width="70" height="80" rx="9" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 3"/><text class="spacer-t" x="247.0" y="695" fill="#5b6672">89–103</text><text class="spacer-s" x="247.0" y="711">锕系</text></g>
+  <text class="fb-label" x="42" y="768" fill="#8a5a3c">镧系</text>
+  <text class="fb-label" x="42" y="854" fill="#5b6672">锕系</text>
+  <g id="elements">
+
+    <g class="cell" id="el-1" data-z="1" data-category="nonmetal">
+      <title>1 · H · 氢 · Hydrogen — 非金属</title>
+      <rect class="box" x="64" y="140" width="70" height="80" rx="9" fill="#fbf5df" stroke="#a67c0b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="74" y="160">1</text>
+      <text class="sym" x="99.0" y="187" fill="#a67c0b">H</text>
+      <text class="zh" x="99.0" y="203.5">氢</text>
+      <text class="en" x="99.0" y="214.5">Hydrogen</text>
+    </g>
+
+    <g class="cell" id="el-2" data-z="2" data-category="noble">
+      <title>2 · He · 氦 · Helium — 稀有气体</title>
+      <rect class="box" x="1322" y="140" width="70" height="80" rx="9" fill="#fceaf1" stroke="#d6457a" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1332" y="160">2</text>
+      <text class="sym" x="1357.0" y="187" fill="#d6457a">He</text>
+      <text class="zh" x="1357.0" y="203.5">氦</text>
+      <text class="en" x="1357.0" y="214.5">Helium</text>
+    </g>
+
+    <g class="cell" id="el-3" data-z="3" data-category="alkali">
+      <title>3 · Li · 锂 · Lithium — 碱金属</title>
+      <rect class="box" x="64" y="226" width="70" height="80" rx="9" fill="#e8f0f8" stroke="#3b6ea5" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="74" y="246">3</text>
+      <text class="sym" x="99.0" y="273" fill="#3b6ea5">Li</text>
+      <text class="zh" x="99.0" y="289.5">锂</text>
+      <text class="en" x="99.0" y="300.5">Lithium</text>
+    </g>
+
+    <g class="cell" id="el-4" data-z="4" data-category="alkaline">
+      <title>4 · Be · 铍 · Beryllium — 碱土金属</title>
+      <rect class="box" x="138" y="226" width="70" height="80" rx="9" fill="#fdf1e3" stroke="#c2710c" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="148" y="246">4</text>
+      <text class="sym" x="173.0" y="273" fill="#c2710c">Be</text>
+      <text class="zh" x="173.0" y="289.5">铍</text>
+      <text class="en" x="173.0" y="300.5">Beryllium</text>
+    </g>
+
+    <g class="cell" id="el-5" data-z="5" data-category="metalloid">
+      <title>5 · B · 硼 · Boron — 类金属</title>
+      <rect class="box" x="952" y="226" width="70" height="80" rx="9" fill="#ecf4e7" stroke="#4d8b31" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="962" y="246">5</text>
+      <text class="sym" x="987.0" y="273" fill="#4d8b31">B</text>
+      <text class="zh" x="987.0" y="289.5">硼</text>
+      <text class="en" x="987.0" y="300.5">Boron</text>
+    </g>
+
+    <g class="cell" id="el-6" data-z="6" data-category="nonmetal">
+      <title>6 · C · 碳 · Carbon — 非金属</title>
+      <rect class="box" x="1026" y="226" width="70" height="80" rx="9" fill="#fbf5df" stroke="#a67c0b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1036" y="246">6</text>
+      <text class="sym" x="1061.0" y="273" fill="#a67c0b">C</text>
+      <text class="zh" x="1061.0" y="289.5">碳</text>
+      <text class="en" x="1061.0" y="300.5">Carbon</text>
+    </g>
+
+    <g class="cell" id="el-7" data-z="7" data-category="nonmetal">
+      <title>7 · N · 氮 · Nitrogen — 非金属</title>
+      <rect class="box" x="1100" y="226" width="70" height="80" rx="9" fill="#fbf5df" stroke="#a67c0b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1110" y="246">7</text>
+      <text class="sym" x="1135.0" y="273" fill="#a67c0b">N</text>
+      <text class="zh" x="1135.0" y="289.5">氮</text>
+      <text class="en" x="1135.0" y="300.5">Nitrogen</text>
+    </g>
+
+    <g class="cell" id="el-8" data-z="8" data-category="nonmetal">
+      <title>8 · O · 氧 · Oxygen — 非金属</title>
+      <rect class="box" x="1174" y="226" width="70" height="80" rx="9" fill="#fbf5df" stroke="#a67c0b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1184" y="246">8</text>
+      <text class="sym" x="1209.0" y="273" fill="#a67c0b">O</text>
+      <text class="zh" x="1209.0" y="289.5">氧</text>
+      <text class="en" x="1209.0" y="300.5">Oxygen</text>
+    </g>
+
+    <g class="cell" id="el-9" data-z="9" data-category="halogen">
+      <title>9 · F · 氟 · Fluorine — 卤素</title>
+      <rect class="box" x="1248" y="226" width="70" height="80" rx="9" fill="#f2ecf8" stroke="#7d4fa3" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1258" y="246">9</text>
+      <text class="sym" x="1283.0" y="273" fill="#7d4fa3">F</text>
+      <text class="zh" x="1283.0" y="289.5">氟</text>
+      <text class="en" x="1283.0" y="300.5">Fluorine</text>
+    </g>
+
+    <g class="cell" id="el-10" data-z="10" data-category="noble">
+      <title>10 · Ne · 氖 · Neon — 稀有气体</title>
+      <rect class="box" x="1322" y="226" width="70" height="80" rx="9" fill="#fceaf1" stroke="#d6457a" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1332" y="246">10</text>
+      <text class="sym" x="1357.0" y="273" fill="#d6457a">Ne</text>
+      <text class="zh" x="1357.0" y="289.5">氖</text>
+      <text class="en" x="1357.0" y="300.5">Neon</text>
+    </g>
+
+    <g class="cell" id="el-11" data-z="11" data-category="alkali">
+      <title>11 · Na · 钠 · Sodium — 碱金属</title>
+      <rect class="box" x="64" y="312" width="70" height="80" rx="9" fill="#e8f0f8" stroke="#3b6ea5" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="74" y="332">11</text>
+      <text class="sym" x="99.0" y="359" fill="#3b6ea5">Na</text>
+      <text class="zh" x="99.0" y="375.5">钠</text>
+      <text class="en" x="99.0" y="386.5">Sodium</text>
+    </g>
+
+    <g class="cell" id="el-12" data-z="12" data-category="alkaline">
+      <title>12 · Mg · 镁 · Magnesium — 碱土金属</title>
+      <rect class="box" x="138" y="312" width="70" height="80" rx="9" fill="#fdf1e3" stroke="#c2710c" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="148" y="332">12</text>
+      <text class="sym" x="173.0" y="359" fill="#c2710c">Mg</text>
+      <text class="zh" x="173.0" y="375.5">镁</text>
+      <text class="en" x="173.0" y="386.5">Magnesium</text>
+    </g>
+
+    <g class="cell" id="el-13" data-z="13" data-category="post">
+      <title>13 · Al · 铝 · Aluminum — 后过渡金属</title>
+      <rect class="box" x="952" y="312" width="70" height="80" rx="9" fill="#e6f4f2" stroke="#22867a" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="962" y="332">13</text>
+      <text class="sym" x="987.0" y="359" fill="#22867a">Al</text>
+      <text class="zh" x="987.0" y="375.5">铝</text>
+      <text class="en" x="987.0" y="386.5">Aluminum</text>
+    </g>
+
+    <g class="cell" id="el-14" data-z="14" data-category="metalloid">
+      <title>14 · Si · 硅 · Silicon — 类金属</title>
+      <rect class="box" x="1026" y="312" width="70" height="80" rx="9" fill="#ecf4e7" stroke="#4d8b31" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1036" y="332">14</text>
+      <text class="sym" x="1061.0" y="359" fill="#4d8b31">Si</text>
+      <text class="zh" x="1061.0" y="375.5">硅</text>
+      <text class="en" x="1061.0" y="386.5">Silicon</text>
+    </g>
+
+    <g class="cell" id="el-15" data-z="15" data-category="nonmetal">
+      <title>15 · P · 磷 · Phosphorus — 非金属</title>
+      <rect class="box" x="1100" y="312" width="70" height="80" rx="9" fill="#fbf5df" stroke="#a67c0b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1110" y="332">15</text>
+      <text class="sym" x="1135.0" y="359" fill="#a67c0b">P</text>
+      <text class="zh" x="1135.0" y="375.5">磷</text>
+      <text class="en" x="1135.0" y="386.5">Phosphorus</text>
+    </g>
+
+    <g class="cell" id="el-16" data-z="16" data-category="nonmetal">
+      <title>16 · S · 硫 · Sulfur — 非金属</title>
+      <rect class="box" x="1174" y="312" width="70" height="80" rx="9" fill="#fbf5df" stroke="#a67c0b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1184" y="332">16</text>
+      <text class="sym" x="1209.0" y="359" fill="#a67c0b">S</text>
+      <text class="zh" x="1209.0" y="375.5">硫</text>
+      <text class="en" x="1209.0" y="386.5">Sulfur</text>
+    </g>
+
+    <g class="cell" id="el-17" data-z="17" data-category="halogen">
+      <title>17 · Cl · 氯 · Chlorine — 卤素</title>
+      <rect class="box" x="1248" y="312" width="70" height="80" rx="9" fill="#f2ecf8" stroke="#7d4fa3" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1258" y="332">17</text>
+      <text class="sym" x="1283.0" y="359" fill="#7d4fa3">Cl</text>
+      <text class="zh" x="1283.0" y="375.5">氯</text>
+      <text class="en" x="1283.0" y="386.5">Chlorine</text>
+    </g>
+
+    <g class="cell" id="el-18" data-z="18" data-category="noble">
+      <title>18 · Ar · 氩 · Argon — 稀有气体</title>
+      <rect class="box" x="1322" y="312" width="70" height="80" rx="9" fill="#fceaf1" stroke="#d6457a" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1332" y="332">18</text>
+      <text class="sym" x="1357.0" y="359" fill="#d6457a">Ar</text>
+      <text class="zh" x="1357.0" y="375.5">氩</text>
+      <text class="en" x="1357.0" y="386.5">Argon</text>
+    </g>
+
+    <g class="cell" id="el-19" data-z="19" data-category="alkali">
+      <title>19 · K · 钾 · Potassium — 碱金属</title>
+      <rect class="box" x="64" y="398" width="70" height="80" rx="9" fill="#e8f0f8" stroke="#3b6ea5" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="74" y="418">19</text>
+      <text class="sym" x="99.0" y="445" fill="#3b6ea5">K</text>
+      <text class="zh" x="99.0" y="461.5">钾</text>
+      <text class="en" x="99.0" y="472.5">Potassium</text>
+    </g>
+
+    <g class="cell" id="el-20" data-z="20" data-category="alkaline">
+      <title>20 · Ca · 钙 · Calcium — 碱土金属</title>
+      <rect class="box" x="138" y="398" width="70" height="80" rx="9" fill="#fdf1e3" stroke="#c2710c" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="148" y="418">20</text>
+      <text class="sym" x="173.0" y="445" fill="#c2710c">Ca</text>
+      <text class="zh" x="173.0" y="461.5">钙</text>
+      <text class="en" x="173.0" y="472.5">Calcium</text>
+    </g>
+
+    <g class="cell" id="el-21" data-z="21" data-category="transition">
+      <title>21 · Sc · 钪 · Scandium — 过渡金属</title>
+      <rect class="box" x="212" y="398" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="222" y="418">21</text>
+      <text class="sym" x="247.0" y="445" fill="#c0392b">Sc</text>
+      <text class="zh" x="247.0" y="461.5">钪</text>
+      <text class="en" x="247.0" y="472.5">Scandium</text>
+    </g>
+
+    <g class="cell" id="el-22" data-z="22" data-category="transition">
+      <title>22 · Ti · 钛 · Titanium — 过渡金属</title>
+      <rect class="box" x="286" y="398" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="296" y="418">22</text>
+      <text class="sym" x="321.0" y="445" fill="#c0392b">Ti</text>
+      <text class="zh" x="321.0" y="461.5">钛</text>
+      <text class="en" x="321.0" y="472.5">Titanium</text>
+    </g>
+
+    <g class="cell" id="el-23" data-z="23" data-category="transition">
+      <title>23 · V · 钒 · Vanadium — 过渡金属</title>
+      <rect class="box" x="360" y="398" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="370" y="418">23</text>
+      <text class="sym" x="395.0" y="445" fill="#c0392b">V</text>
+      <text class="zh" x="395.0" y="461.5">钒</text>
+      <text class="en" x="395.0" y="472.5">Vanadium</text>
+    </g>
+
+    <g class="cell" id="el-24" data-z="24" data-category="transition">
+      <title>24 · Cr · 铬 · Chromium — 过渡金属</title>
+      <rect class="box" x="434" y="398" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="444" y="418">24</text>
+      <text class="sym" x="469.0" y="445" fill="#c0392b">Cr</text>
+      <text class="zh" x="469.0" y="461.5">铬</text>
+      <text class="en" x="469.0" y="472.5">Chromium</text>
+    </g>
+
+    <g class="cell" id="el-25" data-z="25" data-category="transition">
+      <title>25 · Mn · 锰 · Manganese — 过渡金属</title>
+      <rect class="box" x="508" y="398" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="518" y="418">25</text>
+      <text class="sym" x="543.0" y="445" fill="#c0392b">Mn</text>
+      <text class="zh" x="543.0" y="461.5">锰</text>
+      <text class="en" x="543.0" y="472.5">Manganese</text>
+    </g>
+
+    <g class="cell" id="el-26" data-z="26" data-category="transition">
+      <title>26 · Fe · 铁 · Iron — 过渡金属</title>
+      <rect class="box" x="582" y="398" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="592" y="418">26</text>
+      <text class="sym" x="617.0" y="445" fill="#c0392b">Fe</text>
+      <text class="zh" x="617.0" y="461.5">铁</text>
+      <text class="en" x="617.0" y="472.5">Iron</text>
+    </g>
+
+    <g class="cell" id="el-27" data-z="27" data-category="transition">
+      <title>27 · Co · 钴 · Cobalt — 过渡金属</title>
+      <rect class="box" x="656" y="398" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="666" y="418">27</text>
+      <text class="sym" x="691.0" y="445" fill="#c0392b">Co</text>
+      <text class="zh" x="691.0" y="461.5">钴</text>
+      <text class="en" x="691.0" y="472.5">Cobalt</text>
+    </g>
+
+    <g class="cell" id="el-28" data-z="28" data-category="transition">
+      <title>28 · Ni · 镍 · Nickel — 过渡金属</title>
+      <rect class="box" x="730" y="398" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="740" y="418">28</text>
+      <text class="sym" x="765.0" y="445" fill="#c0392b">Ni</text>
+      <text class="zh" x="765.0" y="461.5">镍</text>
+      <text class="en" x="765.0" y="472.5">Nickel</text>
+    </g>
+
+    <g class="cell" id="el-29" data-z="29" data-category="transition">
+      <title>29 · Cu · 铜 · Copper — 过渡金属</title>
+      <rect class="box" x="804" y="398" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="814" y="418">29</text>
+      <text class="sym" x="839.0" y="445" fill="#c0392b">Cu</text>
+      <text class="zh" x="839.0" y="461.5">铜</text>
+      <text class="en" x="839.0" y="472.5">Copper</text>
+    </g>
+
+    <g class="cell" id="el-30" data-z="30" data-category="transition">
+      <title>30 · Zn · 锌 · Zinc — 过渡金属</title>
+      <rect class="box" x="878" y="398" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="888" y="418">30</text>
+      <text class="sym" x="913.0" y="445" fill="#c0392b">Zn</text>
+      <text class="zh" x="913.0" y="461.5">锌</text>
+      <text class="en" x="913.0" y="472.5">Zinc</text>
+    </g>
+
+    <g class="cell" id="el-31" data-z="31" data-category="post">
+      <title>31 · Ga · 镓 · Gallium — 后过渡金属</title>
+      <rect class="box" x="952" y="398" width="70" height="80" rx="9" fill="#e6f4f2" stroke="#22867a" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="962" y="418">31</text>
+      <text class="sym" x="987.0" y="445" fill="#22867a">Ga</text>
+      <text class="zh" x="987.0" y="461.5">镓</text>
+      <text class="en" x="987.0" y="472.5">Gallium</text>
+    </g>
+
+    <g class="cell" id="el-32" data-z="32" data-category="metalloid">
+      <title>32 · Ge · 锗 · Germanium — 类金属</title>
+      <rect class="box" x="1026" y="398" width="70" height="80" rx="9" fill="#ecf4e7" stroke="#4d8b31" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1036" y="418">32</text>
+      <text class="sym" x="1061.0" y="445" fill="#4d8b31">Ge</text>
+      <text class="zh" x="1061.0" y="461.5">锗</text>
+      <text class="en" x="1061.0" y="472.5">Germanium</text>
+    </g>
+
+    <g class="cell" id="el-33" data-z="33" data-category="metalloid">
+      <title>33 · As · 砷 · Arsenic — 类金属</title>
+      <rect class="box" x="1100" y="398" width="70" height="80" rx="9" fill="#ecf4e7" stroke="#4d8b31" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1110" y="418">33</text>
+      <text class="sym" x="1135.0" y="445" fill="#4d8b31">As</text>
+      <text class="zh" x="1135.0" y="461.5">砷</text>
+      <text class="en" x="1135.0" y="472.5">Arsenic</text>
+    </g>
+
+    <g class="cell" id="el-34" data-z="34" data-category="nonmetal">
+      <title>34 · Se · 硒 · Selenium — 非金属</title>
+      <rect class="box" x="1174" y="398" width="70" height="80" rx="9" fill="#fbf5df" stroke="#a67c0b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1184" y="418">34</text>
+      <text class="sym" x="1209.0" y="445" fill="#a67c0b">Se</text>
+      <text class="zh" x="1209.0" y="461.5">硒</text>
+      <text class="en" x="1209.0" y="472.5">Selenium</text>
+    </g>
+
+    <g class="cell" id="el-35" data-z="35" data-category="halogen">
+      <title>35 · Br · 溴 · Bromine — 卤素</title>
+      <rect class="box" x="1248" y="398" width="70" height="80" rx="9" fill="#f2ecf8" stroke="#7d4fa3" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1258" y="418">35</text>
+      <text class="sym" x="1283.0" y="445" fill="#7d4fa3">Br</text>
+      <text class="zh" x="1283.0" y="461.5">溴</text>
+      <text class="en" x="1283.0" y="472.5">Bromine</text>
+    </g>
+
+    <g class="cell" id="el-36" data-z="36" data-category="noble">
+      <title>36 · Kr · 氪 · Krypton — 稀有气体</title>
+      <rect class="box" x="1322" y="398" width="70" height="80" rx="9" fill="#fceaf1" stroke="#d6457a" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1332" y="418">36</text>
+      <text class="sym" x="1357.0" y="445" fill="#d6457a">Kr</text>
+      <text class="zh" x="1357.0" y="461.5">氪</text>
+      <text class="en" x="1357.0" y="472.5">Krypton</text>
+    </g>
+
+    <g class="cell" id="el-37" data-z="37" data-category="alkali">
+      <title>37 · Rb · 铷 · Rubidium — 碱金属</title>
+      <rect class="box" x="64" y="484" width="70" height="80" rx="9" fill="#e8f0f8" stroke="#3b6ea5" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="74" y="504">37</text>
+      <text class="sym" x="99.0" y="531" fill="#3b6ea5">Rb</text>
+      <text class="zh" x="99.0" y="547.5">铷</text>
+      <text class="en" x="99.0" y="558.5">Rubidium</text>
+    </g>
+
+    <g class="cell" id="el-38" data-z="38" data-category="alkaline">
+      <title>38 · Sr · 锶 · Strontium — 碱土金属</title>
+      <rect class="box" x="138" y="484" width="70" height="80" rx="9" fill="#fdf1e3" stroke="#c2710c" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="148" y="504">38</text>
+      <text class="sym" x="173.0" y="531" fill="#c2710c">Sr</text>
+      <text class="zh" x="173.0" y="547.5">锶</text>
+      <text class="en" x="173.0" y="558.5">Strontium</text>
+    </g>
+
+    <g class="cell" id="el-39" data-z="39" data-category="transition">
+      <title>39 · Y · 钇 · Yttrium — 过渡金属</title>
+      <rect class="box" x="212" y="484" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="222" y="504">39</text>
+      <text class="sym" x="247.0" y="531" fill="#c0392b">Y</text>
+      <text class="zh" x="247.0" y="547.5">钇</text>
+      <text class="en" x="247.0" y="558.5">Yttrium</text>
+    </g>
+
+    <g class="cell" id="el-40" data-z="40" data-category="transition">
+      <title>40 · Zr · 锆 · Zirconium — 过渡金属</title>
+      <rect class="box" x="286" y="484" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="296" y="504">40</text>
+      <text class="sym" x="321.0" y="531" fill="#c0392b">Zr</text>
+      <text class="zh" x="321.0" y="547.5">锆</text>
+      <text class="en" x="321.0" y="558.5">Zirconium</text>
+    </g>
+
+    <g class="cell" id="el-41" data-z="41" data-category="transition">
+      <title>41 · Nb · 铌 · Niobium — 过渡金属</title>
+      <rect class="box" x="360" y="484" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="370" y="504">41</text>
+      <text class="sym" x="395.0" y="531" fill="#c0392b">Nb</text>
+      <text class="zh" x="395.0" y="547.5">铌</text>
+      <text class="en" x="395.0" y="558.5">Niobium</text>
+    </g>
+
+    <g class="cell" id="el-42" data-z="42" data-category="transition">
+      <title>42 · Mo · 钼 · Molybdenum — 过渡金属</title>
+      <rect class="box" x="434" y="484" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="444" y="504">42</text>
+      <text class="sym" x="469.0" y="531" fill="#c0392b">Mo</text>
+      <text class="zh" x="469.0" y="547.5">钼</text>
+      <text class="en" x="469.0" y="558.5">Molybdenum</text>
+    </g>
+
+    <g class="cell" id="el-43" data-z="43" data-category="transition">
+      <title>43 · Tc · 锝 · Technetium — 过渡金属</title>
+      <rect class="box" x="508" y="484" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="518" y="504">43</text>
+      <text class="sym" x="543.0" y="531" fill="#c0392b">Tc</text>
+      <text class="zh" x="543.0" y="547.5">锝</text>
+      <text class="en" x="543.0" y="558.5">Technetium</text>
+    </g>
+
+    <g class="cell" id="el-44" data-z="44" data-category="transition">
+      <title>44 · Ru · 钌 · Ruthenium — 过渡金属</title>
+      <rect class="box" x="582" y="484" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="592" y="504">44</text>
+      <text class="sym" x="617.0" y="531" fill="#c0392b">Ru</text>
+      <text class="zh" x="617.0" y="547.5">钌</text>
+      <text class="en" x="617.0" y="558.5">Ruthenium</text>
+    </g>
+
+    <g class="cell" id="el-45" data-z="45" data-category="transition">
+      <title>45 · Rh · 铑 · Rhodium — 过渡金属</title>
+      <rect class="box" x="656" y="484" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="666" y="504">45</text>
+      <text class="sym" x="691.0" y="531" fill="#c0392b">Rh</text>
+      <text class="zh" x="691.0" y="547.5">铑</text>
+      <text class="en" x="691.0" y="558.5">Rhodium</text>
+    </g>
+
+    <g class="cell" id="el-46" data-z="46" data-category="transition">
+      <title>46 · Pd · 钯 · Palladium — 过渡金属</title>
+      <rect class="box" x="730" y="484" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="740" y="504">46</text>
+      <text class="sym" x="765.0" y="531" fill="#c0392b">Pd</text>
+      <text class="zh" x="765.0" y="547.5">钯</text>
+      <text class="en" x="765.0" y="558.5">Palladium</text>
+    </g>
+
+    <g class="cell" id="el-47" data-z="47" data-category="transition">
+      <title>47 · Ag · 银 · Silver — 过渡金属</title>
+      <rect class="box" x="804" y="484" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="814" y="504">47</text>
+      <text class="sym" x="839.0" y="531" fill="#c0392b">Ag</text>
+      <text class="zh" x="839.0" y="547.5">银</text>
+      <text class="en" x="839.0" y="558.5">Silver</text>
+    </g>
+
+    <g class="cell" id="el-48" data-z="48" data-category="transition">
+      <title>48 · Cd · 镉 · Cadmium — 过渡金属</title>
+      <rect class="box" x="878" y="484" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="888" y="504">48</text>
+      <text class="sym" x="913.0" y="531" fill="#c0392b">Cd</text>
+      <text class="zh" x="913.0" y="547.5">镉</text>
+      <text class="en" x="913.0" y="558.5">Cadmium</text>
+    </g>
+
+    <g class="cell" id="el-49" data-z="49" data-category="post">
+      <title>49 · In · 铟 · Indium — 后过渡金属</title>
+      <rect class="box" x="952" y="484" width="70" height="80" rx="9" fill="#e6f4f2" stroke="#22867a" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="962" y="504">49</text>
+      <text class="sym" x="987.0" y="531" fill="#22867a">In</text>
+      <text class="zh" x="987.0" y="547.5">铟</text>
+      <text class="en" x="987.0" y="558.5">Indium</text>
+    </g>
+
+    <g class="cell" id="el-50" data-z="50" data-category="post">
+      <title>50 · Sn · 锡 · Tin — 后过渡金属</title>
+      <rect class="box" x="1026" y="484" width="70" height="80" rx="9" fill="#e6f4f2" stroke="#22867a" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1036" y="504">50</text>
+      <text class="sym" x="1061.0" y="531" fill="#22867a">Sn</text>
+      <text class="zh" x="1061.0" y="547.5">锡</text>
+      <text class="en" x="1061.0" y="558.5">Tin</text>
+    </g>
+
+    <g class="cell" id="el-51" data-z="51" data-category="metalloid">
+      <title>51 · Sb · 锑 · Antimony — 类金属</title>
+      <rect class="box" x="1100" y="484" width="70" height="80" rx="9" fill="#ecf4e7" stroke="#4d8b31" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1110" y="504">51</text>
+      <text class="sym" x="1135.0" y="531" fill="#4d8b31">Sb</text>
+      <text class="zh" x="1135.0" y="547.5">锑</text>
+      <text class="en" x="1135.0" y="558.5">Antimony</text>
+    </g>
+
+    <g class="cell" id="el-52" data-z="52" data-category="metalloid">
+      <title>52 · Te · 碲 · Tellurium — 类金属</title>
+      <rect class="box" x="1174" y="484" width="70" height="80" rx="9" fill="#ecf4e7" stroke="#4d8b31" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1184" y="504">52</text>
+      <text class="sym" x="1209.0" y="531" fill="#4d8b31">Te</text>
+      <text class="zh" x="1209.0" y="547.5">碲</text>
+      <text class="en" x="1209.0" y="558.5">Tellurium</text>
+    </g>
+
+    <g class="cell" id="el-53" data-z="53" data-category="halogen">
+      <title>53 · I · 碘 · Iodine — 卤素</title>
+      <rect class="box" x="1248" y="484" width="70" height="80" rx="9" fill="#f2ecf8" stroke="#7d4fa3" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1258" y="504">53</text>
+      <text class="sym" x="1283.0" y="531" fill="#7d4fa3">I</text>
+      <text class="zh" x="1283.0" y="547.5">碘</text>
+      <text class="en" x="1283.0" y="558.5">Iodine</text>
+    </g>
+
+    <g class="cell" id="el-54" data-z="54" data-category="noble">
+      <title>54 · Xe · 氙 · Xenon — 稀有气体</title>
+      <rect class="box" x="1322" y="484" width="70" height="80" rx="9" fill="#fceaf1" stroke="#d6457a" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1332" y="504">54</text>
+      <text class="sym" x="1357.0" y="531" fill="#d6457a">Xe</text>
+      <text class="zh" x="1357.0" y="547.5">氙</text>
+      <text class="en" x="1357.0" y="558.5">Xenon</text>
+    </g>
+
+    <g class="cell" id="el-55" data-z="55" data-category="alkali">
+      <title>55 · Cs · 铯 · Cesium — 碱金属</title>
+      <rect class="box" x="64" y="570" width="70" height="80" rx="9" fill="#e8f0f8" stroke="#3b6ea5" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="74" y="590">55</text>
+      <text class="sym" x="99.0" y="617" fill="#3b6ea5">Cs</text>
+      <text class="zh" x="99.0" y="633.5">铯</text>
+      <text class="en" x="99.0" y="644.5">Cesium</text>
+    </g>
+
+    <g class="cell" id="el-56" data-z="56" data-category="alkaline">
+      <title>56 · Ba · 钡 · Barium — 碱土金属</title>
+      <rect class="box" x="138" y="570" width="70" height="80" rx="9" fill="#fdf1e3" stroke="#c2710c" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="148" y="590">56</text>
+      <text class="sym" x="173.0" y="617" fill="#c2710c">Ba</text>
+      <text class="zh" x="173.0" y="633.5">钡</text>
+      <text class="en" x="173.0" y="644.5">Barium</text>
+    </g>
+
+    <g class="cell" id="el-57" data-z="57" data-category="lanthanide">
+      <title>57 · La · 镧 · Lanthanum — 镧系</title>
+      <rect class="box" x="212" y="742" width="70" height="80" rx="9" fill="#f5ede8" stroke="#8a5a3c" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="222" y="762">57</text>
+      <text class="sym" x="247.0" y="789" fill="#8a5a3c">La</text>
+      <text class="zh" x="247.0" y="805.5">镧</text>
+      <text class="en" x="247.0" y="816.5">Lanthanum</text>
+    </g>
+
+    <g class="cell" id="el-58" data-z="58" data-category="lanthanide">
+      <title>58 · Ce · 铈 · Cerium — 镧系</title>
+      <rect class="box" x="286" y="742" width="70" height="80" rx="9" fill="#f5ede8" stroke="#8a5a3c" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="296" y="762">58</text>
+      <text class="sym" x="321.0" y="789" fill="#8a5a3c">Ce</text>
+      <text class="zh" x="321.0" y="805.5">铈</text>
+      <text class="en" x="321.0" y="816.5">Cerium</text>
+    </g>
+
+    <g class="cell" id="el-59" data-z="59" data-category="lanthanide">
+      <title>59 · Pr · 镨 · Praseodymium — 镧系</title>
+      <rect class="box" x="360" y="742" width="70" height="80" rx="9" fill="#f5ede8" stroke="#8a5a3c" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="370" y="762">59</text>
+      <text class="sym" x="395.0" y="789" fill="#8a5a3c">Pr</text>
+      <text class="zh" x="395.0" y="805.5">镨</text>
+      <text class="en" x="395.0" y="816.5">Praseodymium</text>
+    </g>
+
+    <g class="cell" id="el-60" data-z="60" data-category="lanthanide">
+      <title>60 · Nd · 钕 · Neodymium — 镧系</title>
+      <rect class="box" x="434" y="742" width="70" height="80" rx="9" fill="#f5ede8" stroke="#8a5a3c" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="444" y="762">60</text>
+      <text class="sym" x="469.0" y="789" fill="#8a5a3c">Nd</text>
+      <text class="zh" x="469.0" y="805.5">钕</text>
+      <text class="en" x="469.0" y="816.5">Neodymium</text>
+    </g>
+
+    <g class="cell" id="el-61" data-z="61" data-category="lanthanide">
+      <title>61 · Pm · 钷 · Promethium — 镧系</title>
+      <rect class="box" x="508" y="742" width="70" height="80" rx="9" fill="#f5ede8" stroke="#8a5a3c" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="518" y="762">61</text>
+      <text class="sym" x="543.0" y="789" fill="#8a5a3c">Pm</text>
+      <text class="zh" x="543.0" y="805.5">钷</text>
+      <text class="en" x="543.0" y="816.5">Promethium</text>
+    </g>
+
+    <g class="cell" id="el-62" data-z="62" data-category="lanthanide">
+      <title>62 · Sm · 钐 · Samarium — 镧系</title>
+      <rect class="box" x="582" y="742" width="70" height="80" rx="9" fill="#f5ede8" stroke="#8a5a3c" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="592" y="762">62</text>
+      <text class="sym" x="617.0" y="789" fill="#8a5a3c">Sm</text>
+      <text class="zh" x="617.0" y="805.5">钐</text>
+      <text class="en" x="617.0" y="816.5">Samarium</text>
+    </g>
+
+    <g class="cell" id="el-63" data-z="63" data-category="lanthanide">
+      <title>63 · Eu · 铕 · Europium — 镧系</title>
+      <rect class="box" x="656" y="742" width="70" height="80" rx="9" fill="#f5ede8" stroke="#8a5a3c" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="666" y="762">63</text>
+      <text class="sym" x="691.0" y="789" fill="#8a5a3c">Eu</text>
+      <text class="zh" x="691.0" y="805.5">铕</text>
+      <text class="en" x="691.0" y="816.5">Europium</text>
+    </g>
+
+    <g class="cell" id="el-64" data-z="64" data-category="lanthanide">
+      <title>64 · Gd · 钆 · Gadolinium — 镧系</title>
+      <rect class="box" x="730" y="742" width="70" height="80" rx="9" fill="#f5ede8" stroke="#8a5a3c" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="740" y="762">64</text>
+      <text class="sym" x="765.0" y="789" fill="#8a5a3c">Gd</text>
+      <text class="zh" x="765.0" y="805.5">钆</text>
+      <text class="en" x="765.0" y="816.5">Gadolinium</text>
+    </g>
+
+    <g class="cell" id="el-65" data-z="65" data-category="lanthanide">
+      <title>65 · Tb · 铽 · Terbium — 镧系</title>
+      <rect class="box" x="804" y="742" width="70" height="80" rx="9" fill="#f5ede8" stroke="#8a5a3c" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="814" y="762">65</text>
+      <text class="sym" x="839.0" y="789" fill="#8a5a3c">Tb</text>
+      <text class="zh" x="839.0" y="805.5">铽</text>
+      <text class="en" x="839.0" y="816.5">Terbium</text>
+    </g>
+
+    <g class="cell" id="el-66" data-z="66" data-category="lanthanide">
+      <title>66 · Dy · 镝 · Dysprosium — 镧系</title>
+      <rect class="box" x="878" y="742" width="70" height="80" rx="9" fill="#f5ede8" stroke="#8a5a3c" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="888" y="762">66</text>
+      <text class="sym" x="913.0" y="789" fill="#8a5a3c">Dy</text>
+      <text class="zh" x="913.0" y="805.5">镝</text>
+      <text class="en" x="913.0" y="816.5">Dysprosium</text>
+    </g>
+
+    <g class="cell" id="el-67" data-z="67" data-category="lanthanide">
+      <title>67 · Ho · 钬 · Holmium — 镧系</title>
+      <rect class="box" x="952" y="742" width="70" height="80" rx="9" fill="#f5ede8" stroke="#8a5a3c" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="962" y="762">67</text>
+      <text class="sym" x="987.0" y="789" fill="#8a5a3c">Ho</text>
+      <text class="zh" x="987.0" y="805.5">钬</text>
+      <text class="en" x="987.0" y="816.5">Holmium</text>
+    </g>
+
+    <g class="cell" id="el-68" data-z="68" data-category="lanthanide">
+      <title>68 · Er · 铒 · Erbium — 镧系</title>
+      <rect class="box" x="1026" y="742" width="70" height="80" rx="9" fill="#f5ede8" stroke="#8a5a3c" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1036" y="762">68</text>
+      <text class="sym" x="1061.0" y="789" fill="#8a5a3c">Er</text>
+      <text class="zh" x="1061.0" y="805.5">铒</text>
+      <text class="en" x="1061.0" y="816.5">Erbium</text>
+    </g>
+
+    <g class="cell" id="el-69" data-z="69" data-category="lanthanide">
+      <title>69 · Tm · 铥 · Thulium — 镧系</title>
+      <rect class="box" x="1100" y="742" width="70" height="80" rx="9" fill="#f5ede8" stroke="#8a5a3c" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1110" y="762">69</text>
+      <text class="sym" x="1135.0" y="789" fill="#8a5a3c">Tm</text>
+      <text class="zh" x="1135.0" y="805.5">铥</text>
+      <text class="en" x="1135.0" y="816.5">Thulium</text>
+    </g>
+
+    <g class="cell" id="el-70" data-z="70" data-category="lanthanide">
+      <title>70 · Yb · 镱 · Ytterbium — 镧系</title>
+      <rect class="box" x="1174" y="742" width="70" height="80" rx="9" fill="#f5ede8" stroke="#8a5a3c" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1184" y="762">70</text>
+      <text class="sym" x="1209.0" y="789" fill="#8a5a3c">Yb</text>
+      <text class="zh" x="1209.0" y="805.5">镱</text>
+      <text class="en" x="1209.0" y="816.5">Ytterbium</text>
+    </g>
+
+    <g class="cell" id="el-71" data-z="71" data-category="lanthanide">
+      <title>71 · Lu · 镥 · Lutetium — 镧系</title>
+      <rect class="box" x="1248" y="742" width="70" height="80" rx="9" fill="#f5ede8" stroke="#8a5a3c" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1258" y="762">71</text>
+      <text class="sym" x="1283.0" y="789" fill="#8a5a3c">Lu</text>
+      <text class="zh" x="1283.0" y="805.5">镥</text>
+      <text class="en" x="1283.0" y="816.5">Lutetium</text>
+    </g>
+
+    <g class="cell" id="el-72" data-z="72" data-category="transition">
+      <title>72 · Hf · 铪 · Hafnium — 过渡金属</title>
+      <rect class="box" x="286" y="570" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="296" y="590">72</text>
+      <text class="sym" x="321.0" y="617" fill="#c0392b">Hf</text>
+      <text class="zh" x="321.0" y="633.5">铪</text>
+      <text class="en" x="321.0" y="644.5">Hafnium</text>
+    </g>
+
+    <g class="cell" id="el-73" data-z="73" data-category="transition">
+      <title>73 · Ta · 钽 · Tantalum — 过渡金属</title>
+      <rect class="box" x="360" y="570" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="370" y="590">73</text>
+      <text class="sym" x="395.0" y="617" fill="#c0392b">Ta</text>
+      <text class="zh" x="395.0" y="633.5">钽</text>
+      <text class="en" x="395.0" y="644.5">Tantalum</text>
+    </g>
+
+    <g class="cell" id="el-74" data-z="74" data-category="transition">
+      <title>74 · W · 钨 · Tungsten — 过渡金属</title>
+      <rect class="box" x="434" y="570" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="444" y="590">74</text>
+      <text class="sym" x="469.0" y="617" fill="#c0392b">W</text>
+      <text class="zh" x="469.0" y="633.5">钨</text>
+      <text class="en" x="469.0" y="644.5">Tungsten</text>
+    </g>
+
+    <g class="cell" id="el-75" data-z="75" data-category="transition">
+      <title>75 · Re · 铼 · Rhenium — 过渡金属</title>
+      <rect class="box" x="508" y="570" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="518" y="590">75</text>
+      <text class="sym" x="543.0" y="617" fill="#c0392b">Re</text>
+      <text class="zh" x="543.0" y="633.5">铼</text>
+      <text class="en" x="543.0" y="644.5">Rhenium</text>
+    </g>
+
+    <g class="cell" id="el-76" data-z="76" data-category="transition">
+      <title>76 · Os · 锇 · Osmium — 过渡金属</title>
+      <rect class="box" x="582" y="570" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="592" y="590">76</text>
+      <text class="sym" x="617.0" y="617" fill="#c0392b">Os</text>
+      <text class="zh" x="617.0" y="633.5">锇</text>
+      <text class="en" x="617.0" y="644.5">Osmium</text>
+    </g>
+
+    <g class="cell" id="el-77" data-z="77" data-category="transition">
+      <title>77 · Ir · 铱 · Iridium — 过渡金属</title>
+      <rect class="box" x="656" y="570" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="666" y="590">77</text>
+      <text class="sym" x="691.0" y="617" fill="#c0392b">Ir</text>
+      <text class="zh" x="691.0" y="633.5">铱</text>
+      <text class="en" x="691.0" y="644.5">Iridium</text>
+    </g>
+
+    <g class="cell" id="el-78" data-z="78" data-category="transition">
+      <title>78 · Pt · 铂 · Platinum — 过渡金属</title>
+      <rect class="box" x="730" y="570" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="740" y="590">78</text>
+      <text class="sym" x="765.0" y="617" fill="#c0392b">Pt</text>
+      <text class="zh" x="765.0" y="633.5">铂</text>
+      <text class="en" x="765.0" y="644.5">Platinum</text>
+    </g>
+
+    <g class="cell" id="el-79" data-z="79" data-category="transition">
+      <title>79 · Au · 金 · Gold — 过渡金属</title>
+      <rect class="box" x="804" y="570" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="814" y="590">79</text>
+      <text class="sym" x="839.0" y="617" fill="#c0392b">Au</text>
+      <text class="zh" x="839.0" y="633.5">金</text>
+      <text class="en" x="839.0" y="644.5">Gold</text>
+    </g>
+
+    <g class="cell" id="el-80" data-z="80" data-category="transition">
+      <title>80 · Hg · 汞 · Mercury — 过渡金属</title>
+      <rect class="box" x="878" y="570" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="888" y="590">80</text>
+      <text class="sym" x="913.0" y="617" fill="#c0392b">Hg</text>
+      <text class="zh" x="913.0" y="633.5">汞</text>
+      <text class="en" x="913.0" y="644.5">Mercury</text>
+    </g>
+
+    <g class="cell" id="el-81" data-z="81" data-category="post">
+      <title>81 · Tl · 铊 · Thallium — 后过渡金属</title>
+      <rect class="box" x="952" y="570" width="70" height="80" rx="9" fill="#e6f4f2" stroke="#22867a" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="962" y="590">81</text>
+      <text class="sym" x="987.0" y="617" fill="#22867a">Tl</text>
+      <text class="zh" x="987.0" y="633.5">铊</text>
+      <text class="en" x="987.0" y="644.5">Thallium</text>
+    </g>
+
+    <g class="cell" id="el-82" data-z="82" data-category="post">
+      <title>82 · Pb · 铅 · Lead — 后过渡金属</title>
+      <rect class="box" x="1026" y="570" width="70" height="80" rx="9" fill="#e6f4f2" stroke="#22867a" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1036" y="590">82</text>
+      <text class="sym" x="1061.0" y="617" fill="#22867a">Pb</text>
+      <text class="zh" x="1061.0" y="633.5">铅</text>
+      <text class="en" x="1061.0" y="644.5">Lead</text>
+    </g>
+
+    <g class="cell" id="el-83" data-z="83" data-category="post">
+      <title>83 · Bi · 铋 · Bismuth — 后过渡金属</title>
+      <rect class="box" x="1100" y="570" width="70" height="80" rx="9" fill="#e6f4f2" stroke="#22867a" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1110" y="590">83</text>
+      <text class="sym" x="1135.0" y="617" fill="#22867a">Bi</text>
+      <text class="zh" x="1135.0" y="633.5">铋</text>
+      <text class="en" x="1135.0" y="644.5">Bismuth</text>
+    </g>
+
+    <g class="cell" id="el-84" data-z="84" data-category="metalloid">
+      <title>84 · Po · 钋 · Polonium — 类金属</title>
+      <rect class="box" x="1174" y="570" width="70" height="80" rx="9" fill="#ecf4e7" stroke="#4d8b31" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1184" y="590">84</text>
+      <text class="sym" x="1209.0" y="617" fill="#4d8b31">Po</text>
+      <text class="zh" x="1209.0" y="633.5">钋</text>
+      <text class="en" x="1209.0" y="644.5">Polonium</text>
+    </g>
+
+    <g class="cell" id="el-85" data-z="85" data-category="halogen">
+      <title>85 · At · 砹 · Astatine — 卤素</title>
+      <rect class="box" x="1248" y="570" width="70" height="80" rx="9" fill="#f2ecf8" stroke="#7d4fa3" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1258" y="590">85</text>
+      <text class="sym" x="1283.0" y="617" fill="#7d4fa3">At</text>
+      <text class="zh" x="1283.0" y="633.5">砹</text>
+      <text class="en" x="1283.0" y="644.5">Astatine</text>
+    </g>
+
+    <g class="cell" id="el-86" data-z="86" data-category="noble">
+      <title>86 · Rn · 氡 · Radon — 稀有气体</title>
+      <rect class="box" x="1322" y="570" width="70" height="80" rx="9" fill="#fceaf1" stroke="#d6457a" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1332" y="590">86</text>
+      <text class="sym" x="1357.0" y="617" fill="#d6457a">Rn</text>
+      <text class="zh" x="1357.0" y="633.5">氡</text>
+      <text class="en" x="1357.0" y="644.5">Radon</text>
+    </g>
+
+    <g class="cell" id="el-87" data-z="87" data-category="alkali">
+      <title>87 · Fr · 钫 · Francium — 碱金属</title>
+      <rect class="box" x="64" y="656" width="70" height="80" rx="9" fill="#e8f0f8" stroke="#3b6ea5" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="74" y="676">87</text>
+      <text class="sym" x="99.0" y="703" fill="#3b6ea5">Fr</text>
+      <text class="zh" x="99.0" y="719.5">钫</text>
+      <text class="en" x="99.0" y="730.5">Francium</text>
+    </g>
+
+    <g class="cell" id="el-88" data-z="88" data-category="alkaline">
+      <title>88 · Ra · 镭 · Radium — 碱土金属</title>
+      <rect class="box" x="138" y="656" width="70" height="80" rx="9" fill="#fdf1e3" stroke="#c2710c" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="148" y="676">88</text>
+      <text class="sym" x="173.0" y="703" fill="#c2710c">Ra</text>
+      <text class="zh" x="173.0" y="719.5">镭</text>
+      <text class="en" x="173.0" y="730.5">Radium</text>
+    </g>
+
+    <g class="cell" id="el-89" data-z="89" data-category="actinide">
+      <title>89 · Ac · 锕 · Actinium — 锕系</title>
+      <rect class="box" x="212" y="828" width="70" height="80" rx="9" fill="#eceff2" stroke="#5b6672" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="222" y="848">89</text>
+      <text class="sym" x="247.0" y="875" fill="#5b6672">Ac</text>
+      <text class="zh" x="247.0" y="891.5">锕</text>
+      <text class="en" x="247.0" y="902.5">Actinium</text>
+    </g>
+
+    <g class="cell" id="el-90" data-z="90" data-category="actinide">
+      <title>90 · Th · 钍 · Thorium — 锕系</title>
+      <rect class="box" x="286" y="828" width="70" height="80" rx="9" fill="#eceff2" stroke="#5b6672" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="296" y="848">90</text>
+      <text class="sym" x="321.0" y="875" fill="#5b6672">Th</text>
+      <text class="zh" x="321.0" y="891.5">钍</text>
+      <text class="en" x="321.0" y="902.5">Thorium</text>
+    </g>
+
+    <g class="cell" id="el-91" data-z="91" data-category="actinide">
+      <title>91 · Pa · 镤 · Protactinium — 锕系</title>
+      <rect class="box" x="360" y="828" width="70" height="80" rx="9" fill="#eceff2" stroke="#5b6672" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="370" y="848">91</text>
+      <text class="sym" x="395.0" y="875" fill="#5b6672">Pa</text>
+      <text class="zh" x="395.0" y="891.5">镤</text>
+      <text class="en" x="395.0" y="902.5">Protactinium</text>
+    </g>
+
+    <g class="cell" id="el-92" data-z="92" data-category="actinide">
+      <title>92 · U · 铀 · Uranium — 锕系</title>
+      <rect class="box" x="434" y="828" width="70" height="80" rx="9" fill="#eceff2" stroke="#5b6672" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="444" y="848">92</text>
+      <text class="sym" x="469.0" y="875" fill="#5b6672">U</text>
+      <text class="zh" x="469.0" y="891.5">铀</text>
+      <text class="en" x="469.0" y="902.5">Uranium</text>
+    </g>
+
+    <g class="cell" id="el-93" data-z="93" data-category="actinide">
+      <title>93 · Np · 镎 · Neptunium — 锕系</title>
+      <rect class="box" x="508" y="828" width="70" height="80" rx="9" fill="#eceff2" stroke="#5b6672" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="518" y="848">93</text>
+      <text class="sym" x="543.0" y="875" fill="#5b6672">Np</text>
+      <text class="zh" x="543.0" y="891.5">镎</text>
+      <text class="en" x="543.0" y="902.5">Neptunium</text>
+    </g>
+
+    <g class="cell" id="el-94" data-z="94" data-category="actinide">
+      <title>94 · Pu · 钚 · Plutonium — 锕系</title>
+      <rect class="box" x="582" y="828" width="70" height="80" rx="9" fill="#eceff2" stroke="#5b6672" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="592" y="848">94</text>
+      <text class="sym" x="617.0" y="875" fill="#5b6672">Pu</text>
+      <text class="zh" x="617.0" y="891.5">钚</text>
+      <text class="en" x="617.0" y="902.5">Plutonium</text>
+    </g>
+
+    <g class="cell" id="el-95" data-z="95" data-category="actinide">
+      <title>95 · Am · 镅 · Americium — 锕系</title>
+      <rect class="box" x="656" y="828" width="70" height="80" rx="9" fill="#eceff2" stroke="#5b6672" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="666" y="848">95</text>
+      <text class="sym" x="691.0" y="875" fill="#5b6672">Am</text>
+      <text class="zh" x="691.0" y="891.5">镅</text>
+      <text class="en" x="691.0" y="902.5">Americium</text>
+    </g>
+
+    <g class="cell" id="el-96" data-z="96" data-category="actinide">
+      <title>96 · Cm · 锔 · Curium — 锕系</title>
+      <rect class="box" x="730" y="828" width="70" height="80" rx="9" fill="#eceff2" stroke="#5b6672" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="740" y="848">96</text>
+      <text class="sym" x="765.0" y="875" fill="#5b6672">Cm</text>
+      <text class="zh" x="765.0" y="891.5">锔</text>
+      <text class="en" x="765.0" y="902.5">Curium</text>
+    </g>
+
+    <g class="cell" id="el-97" data-z="97" data-category="actinide">
+      <title>97 · Bk · 锫 · Berkelium — 锕系</title>
+      <rect class="box" x="804" y="828" width="70" height="80" rx="9" fill="#eceff2" stroke="#5b6672" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="814" y="848">97</text>
+      <text class="sym" x="839.0" y="875" fill="#5b6672">Bk</text>
+      <text class="zh" x="839.0" y="891.5">锫</text>
+      <text class="en" x="839.0" y="902.5">Berkelium</text>
+    </g>
+
+    <g class="cell" id="el-98" data-z="98" data-category="actinide">
+      <title>98 · Cf · 锎 · Californium — 锕系</title>
+      <rect class="box" x="878" y="828" width="70" height="80" rx="9" fill="#eceff2" stroke="#5b6672" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="888" y="848">98</text>
+      <text class="sym" x="913.0" y="875" fill="#5b6672">Cf</text>
+      <text class="zh" x="913.0" y="891.5">锎</text>
+      <text class="en" x="913.0" y="902.5">Californium</text>
+    </g>
+
+    <g class="cell" id="el-99" data-z="99" data-category="actinide">
+      <title>99 · Es · 锿 · Einsteinium — 锕系</title>
+      <rect class="box" x="952" y="828" width="70" height="80" rx="9" fill="#eceff2" stroke="#5b6672" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="962" y="848">99</text>
+      <text class="sym" x="987.0" y="875" fill="#5b6672">Es</text>
+      <text class="zh" x="987.0" y="891.5">锿</text>
+      <text class="en" x="987.0" y="902.5">Einsteinium</text>
+    </g>
+
+    <g class="cell" id="el-100" data-z="100" data-category="actinide">
+      <title>100 · Fm · 镄 · Fermium — 锕系</title>
+      <rect class="box" x="1026" y="828" width="70" height="80" rx="9" fill="#eceff2" stroke="#5b6672" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1036" y="848">100</text>
+      <text class="sym" x="1061.0" y="875" fill="#5b6672">Fm</text>
+      <text class="zh" x="1061.0" y="891.5">镄</text>
+      <text class="en" x="1061.0" y="902.5">Fermium</text>
+    </g>
+
+    <g class="cell" id="el-101" data-z="101" data-category="actinide">
+      <title>101 · Md · 钔 · Mendelevium — 锕系</title>
+      <rect class="box" x="1100" y="828" width="70" height="80" rx="9" fill="#eceff2" stroke="#5b6672" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1110" y="848">101</text>
+      <text class="sym" x="1135.0" y="875" fill="#5b6672">Md</text>
+      <text class="zh" x="1135.0" y="891.5">钔</text>
+      <text class="en" x="1135.0" y="902.5">Mendelevium</text>
+    </g>
+
+    <g class="cell" id="el-102" data-z="102" data-category="actinide">
+      <title>102 · No · 锘 · Nobelium — 锕系</title>
+      <rect class="box" x="1174" y="828" width="70" height="80" rx="9" fill="#eceff2" stroke="#5b6672" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1184" y="848">102</text>
+      <text class="sym" x="1209.0" y="875" fill="#5b6672">No</text>
+      <text class="zh" x="1209.0" y="891.5">锘</text>
+      <text class="en" x="1209.0" y="902.5">Nobelium</text>
+    </g>
+
+    <g class="cell" id="el-103" data-z="103" data-category="actinide">
+      <title>103 · Lr · 铹 · Lawrencium — 锕系</title>
+      <rect class="box" x="1248" y="828" width="70" height="80" rx="9" fill="#eceff2" stroke="#5b6672" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1258" y="848">103</text>
+      <text class="sym" x="1283.0" y="875" fill="#5b6672">Lr</text>
+      <text class="zh" x="1283.0" y="891.5">铹</text>
+      <text class="en" x="1283.0" y="902.5">Lawrencium</text>
+    </g>
+
+    <g class="cell" id="el-104" data-z="104" data-category="transition">
+      <title>104 · Rf · 𬬻 · Rutherfordium — 过渡金属</title>
+      <rect class="box" x="286" y="656" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="296" y="676">104</text>
+      <text class="sym" x="321.0" y="703" fill="#c0392b">Rf</text>
+      <text class="zh" x="321.0" y="719.5">𬬻</text>
+      <text class="en" x="321.0" y="730.5">Rutherfordium</text>
+    </g>
+
+    <g class="cell" id="el-105" data-z="105" data-category="transition">
+      <title>105 · Db · 𬭊 · Dubnium — 过渡金属</title>
+      <rect class="box" x="360" y="656" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="370" y="676">105</text>
+      <text class="sym" x="395.0" y="703" fill="#c0392b">Db</text>
+      <text class="zh" x="395.0" y="719.5">𬭊</text>
+      <text class="en" x="395.0" y="730.5">Dubnium</text>
+    </g>
+
+    <g class="cell" id="el-106" data-z="106" data-category="transition">
+      <title>106 · Sg · 𬭳 · Seaborgium — 过渡金属</title>
+      <rect class="box" x="434" y="656" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="444" y="676">106</text>
+      <text class="sym" x="469.0" y="703" fill="#c0392b">Sg</text>
+      <text class="zh" x="469.0" y="719.5">𬭳</text>
+      <text class="en" x="469.0" y="730.5">Seaborgium</text>
+    </g>
+
+    <g class="cell" id="el-107" data-z="107" data-category="transition">
+      <title>107 · Bh · 𬭛 · Bohrium — 过渡金属</title>
+      <rect class="box" x="508" y="656" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="518" y="676">107</text>
+      <text class="sym" x="543.0" y="703" fill="#c0392b">Bh</text>
+      <text class="zh" x="543.0" y="719.5">𬭛</text>
+      <text class="en" x="543.0" y="730.5">Bohrium</text>
+    </g>
+
+    <g class="cell" id="el-108" data-z="108" data-category="transition">
+      <title>108 · Hs · 𬭶 · Hassium — 过渡金属</title>
+      <rect class="box" x="582" y="656" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="592" y="676">108</text>
+      <text class="sym" x="617.0" y="703" fill="#c0392b">Hs</text>
+      <text class="zh" x="617.0" y="719.5">𬭶</text>
+      <text class="en" x="617.0" y="730.5">Hassium</text>
+    </g>
+
+    <g class="cell" id="el-109" data-z="109" data-category="transition">
+      <title>109 · Mt · 鿏 · Meitnerium — 过渡金属</title>
+      <rect class="box" x="656" y="656" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="666" y="676">109</text>
+      <text class="sym" x="691.0" y="703" fill="#c0392b">Mt</text>
+      <text class="zh" x="691.0" y="719.5">鿏</text>
+      <text class="en" x="691.0" y="730.5">Meitnerium</text>
+    </g>
+
+    <g class="cell" id="el-110" data-z="110" data-category="transition">
+      <title>110 · Ds · 𫟼 · Darmstadtium — 过渡金属</title>
+      <rect class="box" x="730" y="656" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="740" y="676">110</text>
+      <text class="sym" x="765.0" y="703" fill="#c0392b">Ds</text>
+      <text class="zh" x="765.0" y="719.5">𫟼</text>
+      <text class="en" x="765.0" y="730.5">Darmstadtium</text>
+    </g>
+
+    <g class="cell" id="el-111" data-z="111" data-category="transition">
+      <title>111 · Rg · 𬬭 · Roentgenium — 过渡金属</title>
+      <rect class="box" x="804" y="656" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="814" y="676">111</text>
+      <text class="sym" x="839.0" y="703" fill="#c0392b">Rg</text>
+      <text class="zh" x="839.0" y="719.5">𬬭</text>
+      <text class="en" x="839.0" y="730.5">Roentgenium</text>
+    </g>
+
+    <g class="cell" id="el-112" data-z="112" data-category="transition">
+      <title>112 · Cn · 鿔 · Copernicium — 过渡金属</title>
+      <rect class="box" x="878" y="656" width="70" height="80" rx="9" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="888" y="676">112</text>
+      <text class="sym" x="913.0" y="703" fill="#c0392b">Cn</text>
+      <text class="zh" x="913.0" y="719.5">鿔</text>
+      <text class="en" x="913.0" y="730.5">Copernicium</text>
+    </g>
+
+    <g class="cell" id="el-113" data-z="113" data-category="post">
+      <title>113 · Nh · 鿭 · Nihonium — 后过渡金属</title>
+      <rect class="box" x="952" y="656" width="70" height="80" rx="9" fill="#e6f4f2" stroke="#22867a" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="962" y="676">113</text>
+      <text class="sym" x="987.0" y="703" fill="#22867a">Nh</text>
+      <text class="zh" x="987.0" y="719.5">鿭</text>
+      <text class="en" x="987.0" y="730.5">Nihonium</text>
+    </g>
+
+    <g class="cell" id="el-114" data-z="114" data-category="post">
+      <title>114 · Fl · 𫓧 · Flerovium — 后过渡金属</title>
+      <rect class="box" x="1026" y="656" width="70" height="80" rx="9" fill="#e6f4f2" stroke="#22867a" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1036" y="676">114</text>
+      <text class="sym" x="1061.0" y="703" fill="#22867a">Fl</text>
+      <text class="zh" x="1061.0" y="719.5">𫓧</text>
+      <text class="en" x="1061.0" y="730.5">Flerovium</text>
+    </g>
+
+    <g class="cell" id="el-115" data-z="115" data-category="post">
+      <title>115 · Mc · 镆 · Moscovium — 后过渡金属</title>
+      <rect class="box" x="1100" y="656" width="70" height="80" rx="9" fill="#e6f4f2" stroke="#22867a" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1110" y="676">115</text>
+      <text class="sym" x="1135.0" y="703" fill="#22867a">Mc</text>
+      <text class="zh" x="1135.0" y="719.5">镆</text>
+      <text class="en" x="1135.0" y="730.5">Moscovium</text>
+    </g>
+
+    <g class="cell" id="el-116" data-z="116" data-category="post">
+      <title>116 · Lv · 𫟷 · Livermorium — 后过渡金属</title>
+      <rect class="box" x="1174" y="656" width="70" height="80" rx="9" fill="#e6f4f2" stroke="#22867a" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1184" y="676">116</text>
+      <text class="sym" x="1209.0" y="703" fill="#22867a">Lv</text>
+      <text class="zh" x="1209.0" y="719.5">𫟷</text>
+      <text class="en" x="1209.0" y="730.5">Livermorium</text>
+    </g>
+
+    <g class="cell" id="el-117" data-z="117" data-category="halogen">
+      <title>117 · Ts · 鿬 · Tennessine — 卤素</title>
+      <rect class="box" x="1248" y="656" width="70" height="80" rx="9" fill="#f2ecf8" stroke="#7d4fa3" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1258" y="676">117</text>
+      <text class="sym" x="1283.0" y="703" fill="#7d4fa3">Ts</text>
+      <text class="zh" x="1283.0" y="719.5">鿬</text>
+      <text class="en" x="1283.0" y="730.5">Tennessine</text>
+    </g>
+
+    <g class="cell" id="el-118" data-z="118" data-category="noble">
+      <title>118 · Og · 鿫 · Oganesson — 稀有气体</title>
+      <rect class="box" x="1322" y="656" width="70" height="80" rx="9" fill="#fceaf1" stroke="#d6457a" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text class="num" x="1332" y="676">118</text>
+      <text class="sym" x="1357.0" y="703" fill="#d6457a">Og</text>
+      <text class="zh" x="1357.0" y="719.5">鿫</text>
+      <text class="en" x="1357.0" y="730.5">Oganesson</text>
+    </g>
+  </g>
+  <g id="legend">
+    <text class="legend-title" x="64" y="972">图例 LEGEND</text>
+    <g class="legend-item" data-category="alkali"><rect class="chip" x="64.0" y="996" width="16" height="16" rx="4.5" fill="#e8f0f8" stroke="#3b6ea5" stroke-opacity="0.55"/><text class="legend-zh" x="88.0" y="1008.5">碱金属<tspan class="legend-en" dx="6">Alkali metals</tspan></text></g>
+    <g class="legend-item" data-category="alkaline"><rect class="chip" x="329.6" y="996" width="16" height="16" rx="4.5" fill="#fdf1e3" stroke="#c2710c" stroke-opacity="0.55"/><text class="legend-zh" x="353.6" y="1008.5">碱土金属<tspan class="legend-en" dx="6">Alkaline earth</tspan></text></g>
+    <g class="legend-item" data-category="transition"><rect class="chip" x="595.2" y="996" width="16" height="16" rx="4.5" fill="#fbeaea" stroke="#c0392b" stroke-opacity="0.55"/><text class="legend-zh" x="619.2" y="1008.5">过渡金属<tspan class="legend-en" dx="6">Transition metals</tspan></text></g>
+    <g class="legend-item" data-category="post"><rect class="chip" x="860.8000000000001" y="996" width="16" height="16" rx="4.5" fill="#e6f4f2" stroke="#22867a" stroke-opacity="0.55"/><text class="legend-zh" x="884.8000000000001" y="1008.5">后过渡金属<tspan class="legend-en" dx="6">Post-transition</tspan></text></g>
+    <g class="legend-item" data-category="metalloid"><rect class="chip" x="1126.4" y="996" width="16" height="16" rx="4.5" fill="#ecf4e7" stroke="#4d8b31" stroke-opacity="0.55"/><text class="legend-zh" x="1150.4" y="1008.5">类金属<tspan class="legend-en" dx="6">Metalloids</tspan></text></g>
+    <g class="legend-item" data-category="nonmetal"><rect class="chip" x="64.0" y="1026" width="16" height="16" rx="4.5" fill="#fbf5df" stroke="#a67c0b" stroke-opacity="0.55"/><text class="legend-zh" x="88.0" y="1038.5">非金属<tspan class="legend-en" dx="6">Reactive nonmetals</tspan></text></g>
+    <g class="legend-item" data-category="halogen"><rect class="chip" x="329.6" y="1026" width="16" height="16" rx="4.5" fill="#f2ecf8" stroke="#7d4fa3" stroke-opacity="0.55"/><text class="legend-zh" x="353.6" y="1038.5">卤素<tspan class="legend-en" dx="6">Halogens</tspan></text></g>
+    <g class="legend-item" data-category="noble"><rect class="chip" x="595.2" y="1026" width="16" height="16" rx="4.5" fill="#fceaf1" stroke="#d6457a" stroke-opacity="0.55"/><text class="legend-zh" x="619.2" y="1038.5">稀有气体<tspan class="legend-en" dx="6">Noble gases</tspan></text></g>
+    <g class="legend-item" data-category="lanthanide"><rect class="chip" x="860.8000000000001" y="1026" width="16" height="16" rx="4.5" fill="#f5ede8" stroke="#8a5a3c" stroke-opacity="0.55"/><text class="legend-zh" x="884.8000000000001" y="1038.5">镧系<tspan class="legend-en" dx="6">Lanthanides</tspan></text></g>
+    <g class="legend-item" data-category="actinide"><rect class="chip" x="1126.4" y="1026" width="16" height="16" rx="4.5" fill="#eceff2" stroke="#5b6672" stroke-opacity="0.55"/><text class="legend-zh" x="1150.4" y="1038.5">锕系<tspan class="legend-en" dx="6">Actinides</tspan></text></g>
+  </g>
+  <text class="note" x="64" y="1074">注：元素分类采用常见教学分类，部分元素（如 Po、At）的归类存在不同说法；英文名称以 IUPAC 为准。</text>
+</svg>
